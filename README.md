@@ -4,5 +4,5 @@ A focused literature review examining spontaneous remission and regression in **
 
 ## Repository Contents
 * **Full Literature Review:** [`Blog_Post.md`](Blog_Post.md) — Detailed background, RCC clinical context, analysis of six immune-response cases, COVID-19/oncolytic discussion, and limitations.
-* **Table 1 Data (Cancer & Category Breakdown):** [`table1_ions_cancer_distribution.csv`](table1_ions_cancer_distribution.csv) — Distribution of 2,409 IONS database cases across solid tumors, systemic cancers, and other/unknown categories.
-* **Table 2 Data (Proposed Remission Mechanisms):** [`table2_ions_remission_mechanisms.csv`](table2_ions_remission_mechanisms.csv) — Case counts and shares across proposed mechanisms in the IONS database.
+* **Table 1 Data (Cancer & Category Breakdown):** [`table1_ions_cancer_distribution.md`](table1_ions_cancer_distribution.md) — Distribution of 2,409 IONS database cases across solid tumors, systemic cancers, and other/unknown categories.
+* **Table 2 Data (Proposed Remission Mechanisms):** [`table2_ions_remission_mechanisms.md`](table2_ions_remission_mechanisms.md) — Case counts and shares across proposed mechanisms in the IONS database.
